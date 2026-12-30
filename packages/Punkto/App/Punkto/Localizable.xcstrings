@@ -1,0 +1,66 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Hide Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏 App"
+          }
+        }
+      }
+    },
+    "Hide the menu bar apps you chose in Punkto. Does nothing when they're already hidden." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏你在 Punkto 中选择的菜单栏 App。若已隐藏则不做任何操作。"
+          }
+        }
+      }
+    },
+    "Show Hidden Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示已隐藏的 App"
+          }
+        }
+      }
+    },
+    "Show the menu bar apps Punkto hides, or hide them again." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示 Punkto 隐藏的菜单栏 App，或再次隐藏它们。"
+          }
+        }
+      }
+    },
+    "Show the menu bar apps Punkto hides. Does nothing when they're already shown." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示 Punkto 隐藏的菜单栏 App。若已显示则不做任何操作。"
+          }
+        }
+      }
+    },
+    "Toggle Hidden Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切换已隐藏的 App"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

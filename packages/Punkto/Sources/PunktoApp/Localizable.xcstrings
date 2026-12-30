@@ -1,0 +1,1568 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ are running." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 正在运行。"
+          }
+        }
+      }
+    },
+    "%@ can now see your menu bar." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 现在可以查看你的菜单栏。"
+          }
+        }
+      }
+    },
+    "%@ didn't quit, so this copy of %@ will quit instead." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ didn't quit, so this copy of %2$@ will quit instead."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 未退出，因此将改为退出这个 %2$@ 副本。"
+          }
+        }
+      }
+    },
+    "%@ Is Already Running" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 已在运行"
+          }
+        }
+      }
+    },
+    "%@, collapsed" : {
+      "comment" : "VoiceOver name of a folded card in the panel's sidebar.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@，已折叠"
+          }
+        }
+      }
+    },
+    "%@, expanded" : {
+      "comment" : "VoiceOver name of an open card in the panel's sidebar.",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@，已展开"
+          }
+        }
+      }
+    },
+    "%lld Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个 App"
+          }
+        }
+      }
+    },
+    "%lld apps selected" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld app selected"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld apps selected"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已选择 %lld 个 App"
+          }
+        }
+      }
+    },
+    "%lld s" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 秒"
+          }
+        }
+      }
+    },
+    "About Punkto" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关于 Punkto"
+          }
+        }
+      }
+    },
+    "Accessibility" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "辅助功能"
+          }
+        }
+      }
+    },
+    "Add %@ to System & App Protection Override" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 %@ 添加到「系统与应用保护覆盖」"
+          }
+        }
+      }
+    },
+    "Allow All Apps…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许所有 App…"
+          }
+        }
+      }
+    },
+    "Allow it, and enter your password if macOS asks." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点击允许；若 macOS 要求，请输入密码。"
+          }
+        }
+      }
+    },
+    "Another Copy of %@ Is Running" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "另一个 %@ 副本正在运行"
+          }
+        }
+      }
+    },
+    "Automatic Updates" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动更新"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回"
+          }
+        }
+      }
+    },
+    "Back to Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回 App"
+          }
+        }
+      }
+    },
+    "Built on Thaw %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基于 Thaw %@ 构建"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查更新…"
+          }
+        }
+      }
+    },
+    "Chevron" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "V 形箭头"
+          }
+        }
+      }
+    },
+    "Choose %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择 %@。"
+          }
+        }
+      }
+    },
+    "Choose Another Image…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择其他图像…"
+          }
+        }
+      }
+    },
+    "Choose Menu Bar Icon" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择菜单栏图标"
+          }
+        }
+      }
+    },
+    "Choose Override System Protections, not Choose Apps." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择「覆盖系统保护」，而不是「选择 App」。"
+          }
+        }
+      }
+    },
+    "Click + below the list." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点击列表下方的 +。"
+          }
+        }
+      }
+    },
+    "Click ⓘ next to %@." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点击 %@ 旁边的 ⓘ。"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        }
+      }
+    },
+    "Control Center's App List" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控制中心的 App 列表"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已复制"
+          }
+        }
+      }
+    },
+    "Copy %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制 %@"
+          }
+        }
+      }
+    },
+    "Copy the version and how Punkto is set up, for a bug report" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制版本信息和 Punkto 的设置情况，用于反馈 Bug"
+          }
+        }
+      }
+    },
+    "Copy version information" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制版本信息"
+          }
+        }
+      }
+    },
+    "Couldn't Quit %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法退出 %@"
+          }
+        }
+      }
+    },
+    "Couldn't Quit the Other Copies" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法退出其他副本"
+          }
+        }
+      }
+    },
+    "Couldn't Quit the Other Copy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法退出另一个副本"
+          }
+        }
+      }
+    },
+    "Credits" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "致谢"
+          }
+        }
+      }
+    },
+    "Deselect All" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消全选"
+          }
+        }
+      }
+    },
+    "Dot" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圆点"
+          }
+        }
+      }
+    },
+    "Drag apps here to hide their menu bar items." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 App 拖到这里，以隐藏它们的菜单栏项目。"
+          }
+        }
+      }
+    },
+    "Drag apps here to show their menu bar items." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 App 拖到这里，以显示它们的菜单栏项目。"
+          }
+        }
+      }
+    },
+    "Drag to the list in System Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拖到「系统设置」中的列表"
+          }
+        }
+      }
+    },
+    "Ellipsis" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "省略号"
+          }
+        }
+      }
+    },
+    "Eye" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "眼睛"
+          }
+        }
+      }
+    },
+    "Find %@ in the list, or drag it there from below." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在列表中找到 %@，或从下方将其拖到此处。"
+          }
+        }
+      }
+    },
+    "Full" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全幅"
+          }
+        }
+      }
+    },
+    "Grant Access" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问权限"
+          }
+        }
+      }
+    },
+    "Grant Access in System Settings…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在「系统设置」中授予访问权限…"
+          }
+        }
+      }
+    },
+    "Grant Access to Control Center's App List" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问控制中心 App 列表的权限"
+          }
+        }
+      }
+    },
+    "Grant Access to Control Center's App List…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问控制中心 App 列表的权限…"
+          }
+        }
+      }
+    },
+    "Grant Access to the Menu Bar Layout Table…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问菜单栏布局表的权限…"
+          }
+        }
+      }
+    },
+    "Grant Access to the Override Indicator's Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问覆盖指示器设置的权限"
+          }
+        }
+      }
+    },
+    "Grant Access…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予访问权限…"
+          }
+        }
+      }
+    },
+    "Grant Accessibility…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授予辅助功能权限…"
+          }
+        }
+      }
+    },
+    "Grant…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "授权…"
+          }
+        }
+      }
+    },
+    "Granted" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已授予"
+          }
+        }
+      }
+    },
+    "Hidden" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏"
+          }
+        }
+      }
+    },
+    "Hide" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏"
+          }
+        }
+      }
+    },
+    "Hide %lld Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏 %lld 个 App"
+          }
+        }
+      }
+    },
+    "Hide Again After" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "之后再次隐藏"
+          }
+        }
+      }
+    },
+    "Hide the Protection Override Indicator" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏系统与应用保护覆盖指示器"
+          }
+        }
+      }
+    },
+    "Hides any app. Live Activities and the camera indicator leave the bar while apps are hidden." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可隐藏任意 App。隐藏 App 时，实时活动和摄像头指示灯会离开菜单栏。"
+          }
+        }
+      }
+    },
+    "Hides the menu bar apps you choose." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏你选择的菜单栏 App。"
+          }
+        }
+      }
+    },
+    "Hiding" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏"
+          }
+        }
+      }
+    },
+    "Hiding is not available on this version of macOS." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本的 macOS 不支持隐藏功能。"
+          }
+        }
+      }
+    },
+    "Image" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图像"
+          }
+        }
+      }
+    },
+    "In System & App Protection Override, click +, choose Punkto, then Override System Protections." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在「系统与应用保护覆盖」中点击 +，选择 Punkto，然后点击「覆盖系统保护」。"
+          }
+        }
+      }
+    },
+    "It goes online only to check for updates, when Automatic Updates is on or when you choose Check for Updates." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅在开启「自动更新」或你选择「检查更新」时联网检查更新。"
+          }
+        }
+      }
+    },
+    "Keep Open" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持打开"
+          }
+        }
+      }
+    },
+    "Launch at Login" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登录时启动"
+          }
+        }
+      }
+    },
+    "Let %@ control your entire Mac" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许 %@ 控制你的整台 Mac"
+          }
+        }
+      }
+    },
+    "Let Punkto Control Your Entire Mac…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许 Punkto 控制你的整台 Mac…"
+          }
+        }
+      }
+    },
+    "Links" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "链接"
+          }
+        }
+      }
+    },
+    "Links and Shortcuts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "链接与快捷指令"
+          }
+        }
+      }
+    },
+    "Liquid Glass" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "液态玻璃"
+          }
+        }
+      }
+    },
+    "Lists only apps with menu bar items, and keeps their order." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅列出含菜单栏项目的 App，并保持其顺序。"
+          }
+        }
+      }
+    },
+    "macOS keeps this item shown, so it can’t be hidden." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 会让此项目保持显示，因此无法隐藏它。"
+          }
+        }
+      }
+    },
+    "Menu Bar Icon" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "菜单栏图标"
+          }
+        }
+      }
+    },
+    "Menu Bar Layout Table" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "菜单栏布局表"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多"
+          }
+        }
+      }
+    },
+    "More about Punkto" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "了解 Punkto 的更多信息"
+          }
+        }
+      }
+    },
+    "Move Down" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向下移动"
+          }
+        }
+      }
+    },
+    "Move Left" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向左移动"
+          }
+        }
+      }
+    },
+    "Move Right" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向右移动"
+          }
+        }
+      }
+    },
+    "Move Up" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向上移动"
+          }
+        }
+      }
+    },
+    "Native" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原生"
+          }
+        }
+      }
+    },
+    "Native hiding can’t hide macOS’s own items." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原生隐藏方式无法隐藏 macOS 自带的项目。"
+          }
+        }
+      }
+    },
+    "Native hiding switches apps off in this one file, as System Settings does." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原生隐藏方式与「系统设置」一样，在此单一文件中关闭 App 的开关。"
+          }
+        }
+      }
+    },
+    "No apps found" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到 App"
+          }
+        }
+      }
+    },
+    "No hidden apps to show. Right-click Punkto's icon to choose apps to hide." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有可显示的已隐藏 App。右键点击 Punkto 图标以选择要隐藏的 App。"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停用"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "好"
+          }
+        }
+      }
+    },
+    "Only one copy of %@ can manage the menu bar at a time." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同一时间只能有一个 %@ 副本管理菜单栏。"
+          }
+        }
+      }
+    },
+    "Open Accessibility Settings…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开「辅助功能」设置…"
+          }
+        }
+      }
+    },
+    "Open Privacy & Security…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开「隐私与安全性」…"
+          }
+        }
+      }
+    },
+    "Open Punkto again from Finder or Spotlight to see this panel." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从访达或聚焦搜索再次打开 Punkto 即可查看此面板。"
+          }
+        }
+      }
+    },
+    "Open Shortcuts" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开「快捷指令」"
+          }
+        }
+      }
+    },
+    "Other apps and scripts can open these. Click one to copy it." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其他 App 和脚本可以打开这些链接。点击即可复制。"
+          }
+        }
+      }
+    },
+    "Other Copies of %@ Are Running" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其他「%@」副本正在运行"
+          }
+        }
+      }
+    },
+    "Panel" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "面板"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私"
+          }
+        }
+      }
+    },
+    "Puck" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圆盘"
+          }
+        }
+      }
+    },
+    "Punkto Bar" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 栏"
+          }
+        }
+      }
+    },
+    "Punkto couldn't change the app switches in System Settings › Menu Bar. Another app may be using them, or someone changed them there." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 无法更改「系统设置 › 菜单栏」中的 App 开关。可能是另一个 App 正在使用它们，或有人在那里改动了设置。"
+          }
+        }
+      }
+    },
+    "Punkto couldn't save its logs" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 无法保存其日志"
+          }
+        }
+      }
+    },
+    "Punkto needs this file to put apps in the order you drag them." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 需要此文件才能按你拖动的顺序排列 App。"
+          }
+        }
+      }
+    },
+    "Punkto reads the menu bar to list the apps on it. Until then it lists every open app." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 会读取菜单栏以列出其中的 App。在此之前，它会列出所有已打开的 App。"
+          }
+        }
+      }
+    },
+    "Punkto reads which apps have menu bar items and where they sit, and keeps it all on this Mac." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 会读取哪些 App 有菜单栏项目及其位置，且所有信息仅保存在这台 Mac 上。"
+          }
+        }
+      }
+    },
+    "Punkto runs from outside the Applications folder, so macOS can leave its icon off the menu bar while other items are hidden. Quit Punkto, move it into the main Applications folder (not the one in your home folder) and open it again." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 从「应用程序」文件夹以外运行，因此在隐藏其他项目时，macOS 可能会让它的图标不显示在菜单栏上。请退出 Punkto，将其移入主「应用程序」文件夹（不是个人文件夹中的那个），然后重新打开。"
+          }
+        }
+      }
+    },
+    "Punkto was added with Choose Apps. Click ⓘ next to it and turn on Control Your Entire Mac and All Apps." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 是通过「选择 App」添加的。点击它旁边的 ⓘ，开启「控制你的整台 Mac」与「所有 App」。"
+          }
+        }
+      }
+    },
+    "Punkto was added with Choose Apps. It needs Control Your Entire Mac and All Apps." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 是通过「选择 App」添加的。它需要「控制你的整台 Mac」与「所有 App」权限。"
+          }
+        }
+      }
+    },
+    "Punkto's links and Shortcuts let other apps show and hide your apps. They can't change Punkto's settings." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkto 的链接与快捷指令允许其他 App 显示和隐藏你的 App，但无法更改 Punkto 的设置。"
+          }
+        }
+      }
+    },
+    "Quit %@ and Continue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出 %@ 并继续"
+          }
+        }
+      }
+    },
+    "Quit It and Continue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出它并继续"
+          }
+        }
+      }
+    },
+    "Quit Punkto" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出 Punkto"
+          }
+        }
+      }
+    },
+    "Quit Them and Continue" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出它们并继续"
+          }
+        }
+      }
+    },
+    "Quit This Copy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出此副本"
+          }
+        }
+      }
+    },
+    "Quit this copy, or quit %@ and continue opening this one." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出此副本，或退出 %@ 并继续打开此副本。"
+          }
+        }
+      }
+    },
+    "Quit this copy, or quit the other copy and continue opening this one." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出此副本，或退出另一个副本并继续打开此副本。"
+          }
+        }
+      }
+    },
+    "Quit this copy, or quit them and continue opening this one." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出此副本，或退出它们并继续打开此副本。"
+          }
+        }
+      }
+    },
+    "Report a Bug" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "反馈 Bug"
+          }
+        }
+      }
+    },
+    "Save Logs…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存日志…"
+          }
+        }
+      }
+    },
+    "See What Punkto Can Access" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看 Punkto 可访问的内容"
+          }
+        }
+      }
+    },
+    "Select “com.apple.universalaccess.plist” to let Punkto keep the override indicator hidden. Punkto gets access to this one file only." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择「com.apple.universalaccess.plist」，以允许 Punkto 保持覆盖指示器隐藏。Punkto 仅获得此单一文件的访问权限。"
+          }
+        }
+      }
+    },
+    "Select “group.com.apple.controlcenter.plist” to let Punkto hide apps the way System Settings does. Punkto gets access to this one file only." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择「group.com.apple.controlcenter.plist」，以允许 Punkto 按「系统设置」的方式隐藏 App。Punkto 仅获得此单一文件的访问权限。"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示"
+          }
+        }
+      }
+    },
+    "Show %lld Apps" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示 %lld 个 App"
+          }
+        }
+      }
+    },
+    "Show as Icons" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示为图标"
+          }
+        }
+      }
+    },
+    "Show as List" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示为列表"
+          }
+        }
+      }
+    },
+    "Show Only Apps with Menu Bar Items…" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅显示含菜单栏项目的 App…"
+          }
+        }
+      }
+    },
+    "Shows your hidden apps in a bar below the menu bar." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在菜单栏下方的栏中显示你已隐藏的 App。"
+          }
+        }
+      }
+    },
+    "Sidebar" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "侧边栏"
+          }
+        }
+      }
+    },
+    "Source Code" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "源代码"
+          }
+        }
+      }
+    },
+    "Support Thaw" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持 Thaw"
+          }
+        }
+      }
+    },
+    "Thaw is running and hides items itself. Punkto shows everything until you quit Thaw." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thaw 正在运行并自行隐藏项目。在退出 Thaw 之前，Punkto 会显示全部项目。"
+          }
+        }
+      }
+    },
+    "The other copy of %@ is still running, so this copy will quit instead." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "另一个 %@ 副本仍在运行，因此此副本将退出。"
+          }
+        }
+      }
+    },
+    "This build doesn't go online." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此版本不会联网。"
+          }
+        }
+      }
+    },
+    "Turn on %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开启 %@"
+          }
+        }
+      }
+    },
+    "Turn on Control Your Entire Mac and All Apps." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开启「控制你的整台 Mac」与「所有 App」。"
+          }
+        }
+      }
+    },
+    "Turn on its switch." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开它的开关。"
+          }
+        }
+      }
+    },
+    "Turn on Punkto in Privacy & Security › Accessibility. Until then Punkto lists every open app." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在「隐私与安全性 › 辅助功能」中开启 Punkto。在此之前，Punkto 会列出所有已打开的 App。"
+          }
+        }
+      }
+    },
+    "Turn on Punkto in Privacy & Security › Device Control and Data Access. Until then Punkto lists every open app." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在「隐私与安全性 › 设备控制与数据访问」中开启 Punkto。在此之前，Punkto 会列出所有已打开的 App。"
+          }
+        }
+      }
+    },
+    "Turn this off for a solid panel that your wallpaper and windows don't show through." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭此项可使用不透明面板，壁纸和窗口不会透出。"
+          }
+        }
+      }
+    },
+    "Turns off its Live Activity for every app, so Punkto can hide it. Other Live Activities stay. Turning this off puts your settings back." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭每个 App 的相应实时活动，以便 Punkto 隐藏它。其他实时活动不受影响。关闭此项会恢复你的原有设置。"
+          }
+        }
+      }
+    },
+    "Under Icon" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图标下方"
+          }
+        }
+      }
+    },
+    "Unpin and Close" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消固定并关闭"
+          }
+        }
+      }
+    },
+    "Uses System Settings' switches. Live Activities stay, but a few apps, such as Zoom, can't be hidden." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用「系统设置」中的开关。实时活动会保留，但少数 App（如 Zoom）无法隐藏。"
+          }
+        }
+      }
+    },
+    "Version %@, build %@, commit %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Version %1$@, build %2$@, commit %3$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "版本 %1$@，构建 %2$@，提交 %3$@"
+          }
+        }
+      }
+    },
+    "Visible" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示"
+          }
+        }
+      }
+    },
+    "What it reads, what it changes and when it goes online." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "它读取哪些内容、更改哪些内容，以及何时联网。"
+          }
+        }
+      }
+    },
+    "What’s New" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新功能"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}
